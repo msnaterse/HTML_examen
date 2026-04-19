@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nl">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="style/main.css" />
+		<title>Contact</title>
+	</head>
+    
+    <body> 
+        <header>
+            <div class="header_info">
+                <h1> Muziekschool H&J</h1>
+                <p class="home"> Contact</p>
+            </div>
+
+            <nav class="header_nav">
+                <button class="hamburger" aria-label="Open menu">&#9776;</button>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="overOns.html">Over ons</a></li>
+                    <li><a href="tarieven.html">Tarieven</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="content">
+            <aside class="left-contact">
+                <h2 class="h2-ta">Adresgegevens</h2>
+                <address class="indi">
+                    Muziekschool H&amp;J<br>
+                    t.a.v. Hannah en Jesse<br>
+                    Industrieterrein 37<br>
+                    5981 NK Panningen<br>
+                    0123-456789<br>
+                    muziekschoolhj@inlook.com
+                </address>
+                <iframe
+                    title="Kaart van Panningen" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19943.50129786076!2d5.943339878012416!3d51.33066640826841!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c748496f19426b%3A0x7359c7332e899397!2s5981%20Panningen!5e0!3m2!1snl!2snl!4v1776022680408!5m2!1snl!2snl"
+                    width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </aside>    
+                
+            <main class="right">
+                <div class="contactformulier">
+                    <h2>Contact</h2>
+                    <p><strong>U kunt een bericht achterlaten via onderstaand contactformulier.</strong></p>
+            
+                    <form method="post" action="bewaarInformatie.php">
+                        <div class="voornaam">
+                            <label>Uw voornaam</label>
+                            <input id="voornaam" class="form-input" type="text" name="voornaam" placeholder="Uw voornaam">
+                        </div>
+            
+                        <div class="achternaam">
+                            <label>Uw achternaam</label>
+                            <input id="achternaam" class="form-input" type="text" name="achternaam" placeholder="Uw achternaam">
+                        </div>
+            
+                        <div class="email">
+                            <label>Uw e-mailadres</label>
+                            <input id="email" class="form-input" type="email" name="achternaam" placeholder="Uw e-mailadres">
+                        </div>
+            
+                        <div class="land">
+                            <label>Uw land</label>
+                            <select id="land" name="land">
+                                <option value="nl" selected>Nederland</option>
+                                <option value="be">België</option>
+                                <option value="de">Duitsland</option>
+                                <option value="fr">Frankrijk</option>
+                            </select>
+                        </div>
+            
+                        <div class="bericht">
+                            <label>Uw bericht</label>
+                            <textarea name="bericht" maxlength="1500" placeholder="Uw tekst hier"></textarea>
+                        </div>
+            
+                        <button class="verzend" type="submit"> Verzend</button>
+                    </form>
+                </div>
+            </main>
+        </div>
+
+        <footer class="footer">© Copyright 2021 Muziekschool H&J </footer>
+
+
+        <script>
+            const btn = document.querySelector(".hamburger");
+            const nav = document.querySelector(".header_nav");
+
+            if (btn && nav) {
+                btn.addEventListener("click", () => {
+                    nav.classList.toggle("open");
+                });
+            }
+        </script>
+    </body>
+</html>

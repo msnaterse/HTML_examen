@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Arial, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* lettertypes */
+h2 {
+    color: chocolate;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+h4 {
+    color: black;
+    font-size: 15px;
+}
+
+.header_info {
+    background-color: darkorange;
+    text-align: center;
+    color: white;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header_nav {
+    border-bottom: 5px solid;
+    color: yellow;
+}
+
+/* Nav lijst */
+.header_nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: chocolate;
+    }
+    
+.header_nav ul li {
+    float: left;
+    }
+    
+.header_nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    }
+    
+.header_nav ul li a:hover, .header_nav a:focus {
+    background-color: sienna;
+    }
+    
+.header_nav ul li a.active {
+    background-color: sienna;
+    }
+    
+.hamburger {
+    display: none;
+    }
+
+
+.footer {
+    background-color: chocolate;
+    min-height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Homepage */
+.home {
+    color: white;
+    font-size: 18px;
+}
+
+.intro {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.left {
+    width: 100%;
+    background-color: #f2b27f;
+    padding: 20px;
+}
+
+.left h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.left .subtitel {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.left img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.left h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.right {
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+}
+
+.welkom, .specialisatie {
+    padding: 20px;
+}
+
+.pt-20 {
+    padding-top: 20px;
+}
+
+.afbeelding_saxafonist {
+    padding: 20px;
+}
+
+/*Over ons*/
+.pt-30 {
+    padding-top: 30px;
+}
+
+.h2-sb {
+    padding: 30px 0;
+}
+
+.img-kind {
+    width: 100%;
+    height: 500px;
+    object-fit:contain;
+}
+
+.h2-oo {
+    padding-top: 15px;
+}
+
+.h3-oo {
+    margin: 20px;
+}
+
+.h4-oo {
+    padding: 10px 0 10px 0;
+}
+
+.afbeelding_hannah {
+    float: right;
+    width: 350px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.afbeelding_jesse {
+    float: left;
+    width: 350px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.docent {
+    width: 90%;
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* Tarieven */
+.voorwaarden p {
+    padding: 15px;
+}
+
+.tarieven hr {
+    margin: 10px 0;
+}
+
+.h2-ta {
+    margin-top: 20px;
+}
+
+.indi {
+    padding-top: 15px;
+}
+
+
+/*contact*/
+.left-contact {
+    background-color: #f2b27f;
+    padding: 20px;
+}
+
+.left-contact h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.left-contact .subtitel {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.left-contact h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+iframe {
+    margin: 20px 0;
+}
+
+.verzend {
+    background-color: darkorange;
+    color:  white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 4px;
+}
+
+/*contactformuilier*/
+.voornaam, .achternaam, .email {
+    padding: 5px;
+    margin: 15px 0;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+}
+
+.land select {
+    width: 100%;
+    padding: 16px 15px;
+    border-width: 1px;
+    background-color: white;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+}
+
+
+.bericht {
+    margin-top: 10px;
+}
+
+.bericht textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px 20px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: #f8f8f8;
+    resize: none;
+}
+
+
+@media (max-width: 767px) {
+     .hamburger {
+        display: block;
+        font-size: 30px;
+        background: sienna;
+        border: none;
+        color: white;
+        cursor: pointer;
+        width: 100%;
+    }
+
+    .header_nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .header_nav.open ul {
+        display: flex;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .content {
+        flex-direction: row;
+    }
+
+    .left, .left-contact {
+        flex: 0 0 350px;
+    }
+
+    .right {
+        flex: 1;
+    }
+
+    .welkom, .specialisatie {
+        padding: 20px 0 0 100px;
+    }
+}

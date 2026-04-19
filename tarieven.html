@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="nl">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="style/main.css" />
+		<title>Tarieven</title>
+	</head>
+
+    <body>
+            <header>
+                <div class="header_info">
+                    <h1> Muziekschool H&J</h1>
+                    <p class="home"> Tarieven</p>
+                </div>
+                
+                <nav class="header_nav">
+                    <button class="hamburger" aria-label="Open menu">&#9776;</button>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="overOns.html">Over ons</a></li>
+                        <li><a class="active" href="tarieven.html">Tarieven</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+                
+            <div class="content">
+                 <aside class="left">
+                    <div class="tarieven">
+                        <h2 class="h2-ta"> Tarieven</h2>
+                        <p class="indi"> Individuele les: €30,- per half uur. </p>
+                        <hr>                            
+                        <p>Groepsles: Dezelfde prijs per persoon (Dus €30 gedeeld door het aantal deelnemers).</p>
+                        <hr>
+                        <p>Groepsles kinderen: €10,- per uur.</p>
+                        </div>
+                    </aside>
+                
+                    <main class="right">
+                        <div class="voorwaarden">
+                            <h2 class="h2-oo"> Voorwaarden</h2>
+                            <h3>Algemene voorwaarden - Muziekschool H&J</h3>
+                            <p><strong> Artikel 1:</strong> Inschrijving</p>
+                            <hr>
+                            <p> U kunt zich inschrijven door u aan te melden bij het bureau van de muziekschool en het
+                                inschrijfformulier te ondertekenen.</p>
+                            <p><strong>Artikel 2:</strong> Duur cursusjaar</p>
+                            <hr>
+                            <p>Het cursusjaar loopt van 1 september tot en met 30 juni van het volgende jaar</p>
+                            <p><strong>Artikel 3:</strong> Uitschrijving</p>
+                            <hr>
+                            <p> Tussentijdse beëindiging/opzegging is uitsluitend mogelijk na een schriftelijk verzoek.</p>
+                        </div>
+                    </main>
+                </div>
+            
+            <footer class="footer"> © Copyright 2021 Muziekschool H&J </footer>
+
+
+        <script>
+            const btn = document.querySelector(".hamburger");
+            const nav = document.querySelector(".header_nav");
+
+            if (btn && nav) {
+                btn.addEventListener("click", () => {
+                    nav.classList.toggle("open");
+                });
+            }
+        </script>
+    </body>
+</html>
